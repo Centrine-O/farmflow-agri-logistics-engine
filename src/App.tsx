@@ -665,9 +665,14 @@ const LandingPage = ({ onEnter }: { onEnter: () => void }) => (
             Explore Platform <ChevronRight className="w-5 h-5" />
           </button>
           <div className="flex -space-x-3">
-             {[1, 2, 3, 4].map(i => (
+             {[
+               'https://images.unsplash.com/photo-1531384441138-2736e62e0919?w=100&h=100&fit=crop&crop=face',
+               'https://images.unsplash.com/photo-1567532939604-b6b5b0db2604?w=100&h=100&fit=crop&crop=face',
+               'https://images.unsplash.com/photo-1522529599102-193c0d76b5b6?w=100&h=100&fit=crop&crop=face',
+               'https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=100&h=100&fit=crop&crop=face',
+             ].map((src, i) => (
                <div key={i} className="w-12 h-12 rounded-full border-4 border-white bg-slate-200 overflow-hidden">
-                 <img src={`https://api.dicebear.com/7.x/avataaars/svg?seed=user${i}`} alt="user" />
+                 <img src={src} alt="cooperative member" className="w-full h-full object-cover" />
                </div>
              ))}
              <div className="pl-6 pt-3">

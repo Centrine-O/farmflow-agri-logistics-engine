@@ -12,10 +12,10 @@ export const CENTERS: CollectionCenter[] = [
 ];
 
 export const PRODUCERS: Producer[] = [
-  { id: 'p-1', name: 'Samuel Gichuru', phone: '+254 711 000 111', category: 'Coffee', centerId: 'c-1', status: 'active', avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Samuel' },
-  { id: 'p-2', name: 'Jane Muthoni', phone: '+254 722 555 666', category: 'Tea', centerId: 'c-2', status: 'active', avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Jane' },
-  { id: 'p-3', name: 'Moses Otieno', phone: '+254 733 999 000', category: 'Dairy', centerId: 'c-3', status: 'active', avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Moses' },
-  { id: 'p-4', name: 'Elizabeth Njeri', phone: '+254 700 123 456', category: 'Coffee', centerId: 'c-1', status: 'active', avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Elizabeth' },
+  { id: 'p-1', name: 'Samuel Gichuru', phone: '+254 711 000 111', category: 'Coffee', centerId: 'c-1', status: 'active', avatar: 'https://images.unsplash.com/photo-1531384441138-2736e62e0919?w=100&h=100&fit=crop&crop=face' },
+  { id: 'p-2', name: 'Jane Muthoni', phone: '+254 722 555 666', category: 'Tea', centerId: 'c-2', status: 'active', avatar: 'https://images.unsplash.com/photo-1567532939604-b6b5b0db2604?w=100&h=100&fit=crop&crop=face' },
+  { id: 'p-3', name: 'Moses Otieno', phone: '+254 733 999 000', category: 'Dairy', centerId: 'c-3', status: 'active', avatar: 'https://images.unsplash.com/photo-1522529599102-193c0d76b5b6?w=100&h=100&fit=crop&crop=face' },
+  { id: 'p-4', name: 'Elizabeth Njeri', phone: '+254 700 123 456', category: 'Coffee', centerId: 'c-1', status: 'active', avatar: 'https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=100&h=100&fit=crop&crop=face' },
 ];
 
 export const MOCK_DELIVERIES: DeliveryRecord[] = [
