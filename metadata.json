@@ -1,0 +1,6 @@
+{
+  "name": "FarmFlow - Agri-Logistics Engine",
+  "description": "A WhatsApp-first logistics platform for agricultural cooperatives. Manages farm-gate collections, produce grading, and automated M-Pesa payments for decentralized supply chains.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
